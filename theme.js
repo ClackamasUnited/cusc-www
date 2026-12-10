@@ -75,7 +75,6 @@ const siteTheme = {
                         <div class="relative group h-full py-4">
                             <button class="uppercase font-black hover:text-[#E21E26]">Resources <i class="fas fa-chevron-down ml-1 text-[#E21E26]"></i></button>
                             <div class="nav-dropdown shadow-2xl">
-                                <a href="${basePath}resources/rangersfc.html" class="block px-6 py-4 hover:bg-[#E21E26] border-b border-white/5 uppercase">Rangers FC Affiliation</a>
                                 <a href="${basePath}resources/policies.html" class="block px-6 py-4 hover:bg-[#E21E26] border-b border-white/5 uppercase">Club Policies</a>
                                 <a href="${basePath}resources/health-safety.html" class="block px-6 py-4 hover:bg-[#E21E26] border-b border-white/5 uppercase">Health &amp; Safety</a>
                                 <a href="${basePath}resources/uniforms.html" class="block px-6 py-4 hover:bg-[#E21E26] border-b border-white/5 uppercase">Uniforms</a>
@@ -157,7 +156,6 @@ const siteTheme = {
                 <div class="border-b border-white/5">
                     <button class="w-full flex justify-between items-center py-4 accordion-trigger text-left uppercase">Resources <i class="fas fa-plus text-[#E21E26]"></i></button>
                     <div class="hidden pl-4 bg-white/5">
-                        <a href="${basePath}resources/rangersfc.html" class="block py-3 text-xs opacity-70 uppercase">Rangers FC Affiliation</a>
                         <a href="${basePath}resources/policies.html" class="block py-3 text-xs opacity-70 uppercase">Club Policies</a>
                         <a href="${basePath}resources/health-safety.html" class="block py-3 text-xs opacity-70 uppercase">Health &amp; Safety</a>
                         <a href="${basePath}resources/uniforms.html" class="block py-3 text-xs opacity-70 uppercase">Uniforms</a>
@@ -209,7 +207,6 @@ const siteTheme = {
                 <div>
                     <h4 class="text-white font-bold uppercase text-[10px] tracking-[0.3em] mb-8">Resources</h4>
                     <ul class="space-y-4 text-xs font-bold uppercase tracking-widest leading-loose">
-                        <li><a href="/resources/rangersfc.html" class="hover:text-[#E21E26] transition">Rangers FC Affiliation</a></li>
                         <li><a href="/resources/policies.html" class="hover:text-[#E21E26] transition">Club Policies</a></li>
                         <li><a href="/resources/health-safety.html" class="hover:text-[#E21E26] transition">Health &amp; Safety</a></li>
                         <li><a href="/scholarships.html" class="hover:text-[#E21E26] transition">Scholarships</a></li>

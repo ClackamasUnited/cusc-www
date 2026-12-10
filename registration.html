@@ -34,8 +34,6 @@
         body .show-rec-spring,
         body .show-camp-summer,
         body .show-camp-spring,
-        body .show-rangers-summer,
-        body .show-rangers-spring,
         body .show-winter-academy { display: none; }
 
         /* 'initial' reverts to element's default display (e.g., block for p, inline-block for a) */
@@ -48,8 +46,6 @@
         [data-show-rec-spring="open"] .show-rec-spring { display: flex; }
         [data-show-camp-summer="open"] .show-camp-summer { display: flex; }
         [data-show-camp-spring="open"] .show-camp-spring { display: flex; }
-        [data-show-rangers-summer="open"] .show-rangers-summer { display: flex; }
-        [data-show-rangers-spring="open"] .show-rangers-spring { display: flex; }
         [data-show-winter-academy="open"] .show-winter-academy { display: flex; }
 
         /* Logic for "No Programs Available" messages */
@@ -61,7 +57,7 @@
 
         body[data-show-rec-fall="closed"][data-show-rec-spring="closed"] .rec-programs .no-programs-message { display: block; }
 
-        body[data-show-camp-summer="closed"][data-show-camp-spring="closed"][data-show-winter-academy="closed"][data-show-rangers-summer="closed"][data-show-rangers-spring="closed"] .camps-programs .no-programs-message { display: block; }
+        body[data-show-camp-summer="closed"][data-show-camp-spring="closed"][data-show-winter-academy="closed"] .camps-programs .no-programs-message { display: block; }
 
     </style>
 </head>
@@ -86,9 +82,7 @@
     data-show-rec-spring="closed"
     data-show-camp-summer="closed"
     data-show-camp-spring="closed"
-    data-show-winter-academy="open"
-    data-show-rangers-summer="closed"
-    data-show-rangers-spring="closed">
+    data-show-winter-academy="open">
 
     <main class="max-w-7xl mx-auto my-20 px-6">
         <div class="text-center mb-16">
@@ -169,16 +163,6 @@
                 <h2 class="text-4xl font-display font-bold uppercase mb-8 italic">Camps & <span class="text-[#E21E26]">Academies</span></h2>
                 <div class="grid grid-cols-1 md:grid-cols-1 gap-x-12 gap-y-6 text-lg divide-y divide-gray-200">
                 
-                    <!-- Rangers Summer Camp -->
-                    <div class="show-rangers-summer items-center pt-4"><strong class="w-48 shrink-0">Rangers Summer Camp:</strong> 
-                        <a href="https://app.playmetrics.com/signup?clubToken=TG9naW4tQ2x1Yi52MS0xMDA2LTE3NzY4NDEzOTB8VUhKdmR4TFFjNGlwclRyUytON2tQOTRQdUwwREVkcmJnSURHL0tvSjljVT0=" class="show-rangers-summer bg-[#E21E26] text-white px-6 py-3 font-bold uppercase text-sm hover:bg-black transition-all">Register for Camp</a>
-                    </div>
-                
-                    <!-- Rangers Spring Camp -->
-                    <div class="show-rangers-spring items-center pt-4"><strong class="w-48 shrink-0">Rangers Spring Camp:</strong> 
-                        <a href="https://app.playmetrics.com/signup?clubToken=TG9naW4tQ2x1Yi52MS0xMDA2LTE3NzY4NDEzOTB8VUhKdmR4TFFjNGlwclRyUytON2tQOTRQdUwwREVkcmJnSURHL0tvSjljVT0=" class="show-rangers-spring bg-[#E21E26] text-white px-6 py-3 font-bold uppercase text-sm hover:bg-black transition-all">Register for Camp</a>
-                    </div>
-
                     <!-- Winter Academy -->
                     <div class="show-winter-academy items-center pt-4"><strong class="w-48 shrink-0">Winter Academy:</strong> 
                         <a href="https://app.playmetrics.com/signup?clubToken=TG9naW4tQ2x1Yi52MS0xMDA2LTE3OTY2Njg3NTN8dlcxZDVCMi91RWxsK0o1OFhyVjBvT1A5cVJqTVFMeStMTFcza0xaSDRHRT0=&program_id=124403" class="show-winter-academy bg-[#E21E26] text-white px-6 py-3 font-bold uppercase text-sm hover:bg-black transition-all">Register for Academy</a>
